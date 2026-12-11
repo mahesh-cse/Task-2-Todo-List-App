@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskFlow - Organize your daily tasks easily.">
+    <title>TaskFlow | Smart To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <a href="#" class="logo">Task<span>Flow.</span></a>
+            <p>Make every day productive.</p>
+        </header>
+
+        <!-- Main Dashboard -->
+        <main class="dashboard">
+
+            <section class="welcome">
+                <p class="date" id="currentDate"></p>
+                <h1>My Tasks <span>✦</span></h1>
+                <p class="subtitle">Plan your day, one task at a time.</p>
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats">
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pendingTasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+            </section>
+
+            <!-- Add Task -->
+            <section class="task-section">
+
+                <h2>Add a New Task</h2>
+
+                <form id="taskForm" class="task-form">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What do you need to do today?"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="addButton">
+                        + Add Task
+                    </button>
+                </form>
+
+                <!-- Filters -->
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">
+                        All Tasks
+                    </button>
+
+                    <button class="filter-btn" data-filter="pending">
+                        Pending
+                    </button>
+
+                    <button class="filter-btn" data-filter="completed">
+                        Completed
+                    </button>
+                </div>
+
+                <!-- Task List -->
+                <div id="taskList" class="task-list">
+                    <div class="empty-state">
+                        <div class="empty-icon">✦</div>
+                        <h3>No tasks yet!</h3>
+                        <p>Add your first task and get started.</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Stay focused. Stay productive. ✦</p>
+            <p>© 2026 TaskFlow. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
